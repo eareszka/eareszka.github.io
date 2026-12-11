@@ -46,7 +46,7 @@ What a visitor should remember, in the user's own priorities:
 ## Evidence on Hand
 
 - Résumé: `Emery_Reszka_Resume.pdf`.
-- Project screenshots in `img/` (PNG plus WebP for the ones shown on the recruiter view). `img/paymybill-1.*` was captured from a local run filled with the app's fake seed data, never from the live feed, which shows real people's posts. Known gaps: the SnipAI image is a title card rather than a screenshot, and the RegionOS shot doesn't fully show what their descriptions claim. Replacing them needs new captures.
+- Project screenshots in `img/` (PNG plus WebP for the ones shown on the recruiter view). `img/yearnly-feed.*` is the feed screenshot from the Yearnly App Store listing (pay-my-bill repo, `docs/app-store/screenshots/6.3in/3-feed.png`), filled with the app's fake seed data, never the live feed, which shows real people's posts. Known gaps: the SnipAI image is a title card rather than a screenshot, and the RegionOS shot doesn't fully show what their descriptions claim. Replacing them needs new captures.
 - Live links: Yearnly, formerly Pay My Bill (App Store: apps.apple.com/us/app/yearnly/id6834926134; web: yearnly.app; spec and decision records at github.com/eareszka/pay-my-bill/tree/main/docs), WingIt (wingit-backend.fly.dev), Pulse (pulse-sooty-pi.vercel.app), SnipAI on the Chrome Web Store, RegionOS v0.1.0 release on GitHub, campus event system repo.
 - Facts: B.S. Computer Science at FGCU, expected December 2027. UW–Milwaukee coursework September 2022 to May 2026. Based in Osprey, Florida, will relocate within the state. U.S. citizen, no sponsorship needed.
 - None exist, and future work must not invent them: testimonials, references, GPA, awards, usage numbers or user counts for any project, or employer endorsements.
